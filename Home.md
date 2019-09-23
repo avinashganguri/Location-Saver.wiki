@@ -5,9 +5,9 @@ Done by,
 
 Lab Id: 4_1
 
-Class Id: 7, Avinash Ganguri (16293133) Done - 
+Class Id: 7, Avinash Ganguri (16293133) Done - CSS, Firebase
 
-Class Id: 9, Sri Sai Nikhil Kantipudi (16292907) Done - 
+Class Id: 9, Sri Sai Nikhil Kantipudi (16292907) Done - Cordava Plugin, Documentation
 
 
 ---------------------------------------------------------
